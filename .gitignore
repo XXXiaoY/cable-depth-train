@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pth
+*.pt
+saved_models/
+cache_*/
+raw_npy/
+resized_npy/
+*.log
